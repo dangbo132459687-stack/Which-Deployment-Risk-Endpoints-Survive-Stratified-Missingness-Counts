@@ -1,0 +1,40 @@
+{
+ "paper-b-warm-01": {
+  "measurements_sha256": "7e9b0dc16347e2dc0bd98031a106a2b6c861e4762aba7355af415362169c86e9",
+  "frozen_job_sha256": "cb5b8f8d20f96a679d5dcb0c8e33a7df2181ec609a9339d344cb09acef431f65",
+  "retained": [
+   "fixture",
+   "Q",
+   "seed",
+   "method",
+   "rep",
+   "total_ns",
+   "pre_ns",
+   "solve_evidence_ns",
+   "verify_ns"
+  ]
+ },
+ "paper-b-vzw-field-01": {
+  "measurements_sha256": "c2bda8cb0b9a3708815b97f9271e94463cf2505bafb516ee93a2e42c40392afe",
+  "frozen_job_sha256": "da7d83dd8fbe4c18c0e99b767bccf8be6e55cf1e78d85651cb49c2fef6be3013",
+  "retained": [
+   "seed",
+   "missing",
+   "old_certified",
+   "ends: side,cm,cj,decision"
+  ]
+ },
+ "paper-b-vzw-cf-01": {
+  "measurements_sha256": "46bac68dd03af7a0d2c89bf6c2b5722d67b557662d91566a75601eb2bd19e12f",
+  "frozen_job_sha256": "943a51c853114cf8953700d9f57a6b806e2a0432cefa3eec864ce6c7755f952e",
+  "retained": [
+   "source_hist",
+   "source_layers",
+   "sizes",
+   "k",
+   "capacities",
+   "global_slack",
+   "rows: missing,side,cm,cj,preserved"
+  ]
+ }
+}
